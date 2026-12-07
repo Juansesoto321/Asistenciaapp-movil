@@ -1,0 +1,25 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+flowchart TB
+    START(["Abrir app"]) --> REST{"¿Sesión guardada?"}
+    REST -->|"No"| LOGIN["LoginScreen"]
+    REST -->|"Sí"| ROL
+    LOGIN -->|"Credenciales válidas"| ROL{"Rol del usuario"}
+    ROL -->|"aprendiz"| TA
+    ROL -->|"instructor"| TI
+    ROL -->|"coordinador / programador"| TC
+    subgraph TA["Pestañas · Aprendiz"]
+        A1["Inicio"] --- A2["Asistencia"] --- A3["Avisos"] --- A4["Perfil"]
+    end
+    subgraph TI["Pestañas · Instructor"]
+        I1["Inicio"] --- I2["Fichas"] --- I3["Justif."] --- I4["Avisos"] --- I5["Perfil"]
+    end
+    subgraph TC["Pestañas · Coordinación"]
+        C1["Seguimiento"] --- C2["Fichas"] --- C3["Avisos"] --- C4["Perfil"]
+    end
+    I1 -->|"toca sesión en curso"| DS["DetalleSesion (stack)"]
+    I2 -->|"toca una ficha"| DF["DetalleFicha (stack)"]
+    C2 -->|"toca una ficha"| DF
+    A1 -->|"Ver historial completo"| A2
+    A4 -->|"Cerrar sesión"| LOGIN
+    I5 -->|"Cerrar sesión"| LOGIN
+    C4 -->|"Cerrar sesión"| LOGIN

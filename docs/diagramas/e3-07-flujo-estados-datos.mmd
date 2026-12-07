@@ -1,0 +1,10 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+flowchart LR
+    A["Pantalla monta<br/>useAsyncData(fetcher)"] --> B["loading"]
+    B -->|"Promise resuelta"| C{"¿Hay datos?"}
+    B -->|"Promise rechazada"| E["error<br/>ErrorBanner + Reintentar"]
+    C -->|"Sí"| D["data<br/>Contenido de la pantalla"]
+    C -->|"No (lista vacía)"| V["vacío<br/>EmptyState informativo"]
+    E -->|"reload()"| B
+    D -->|"Pull-to-refresh / reload()"| B
+    V -->|"Pull-to-refresh / reload()"| B

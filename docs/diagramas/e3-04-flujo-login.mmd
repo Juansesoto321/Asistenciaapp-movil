@@ -1,0 +1,9 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'18px'}, 'flowchart':{'nodeSpacing':30,'rankSpacing':30,'curve':'basis'}}}%%
+flowchart TB
+    A(["Usuario escribe correo y contraseña<br/>y toca «Ingresar»"]) --> C{"¿Validación en el cliente<br/>correcta?"}
+    C -->|"No"| C1["Mensaje bajo el campo:<br/>«Escribe tu correo y contraseña»<br/>o «Escribe un correo válido»"]
+    C -->|"Sí"| E["authService.login()<br/>mock → usuarios.json<br/>api → POST /api/auth/login"]
+    E --> I{"¿Credenciales<br/>válidas?"}
+    I -->|"No (401)"| J["Alerta «Correo o contraseña<br/>incorrectos» · sigue en Login"]
+    I -->|"Sí"| K["Guarda token + usuario<br/>(SecureStore y AuthContext)"]
+    K --> L(["RootNavigator muestra<br/>las pestañas del rol"])

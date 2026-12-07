@@ -1,0 +1,32 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+flowchart TB
+    U(["Usuario móvil<br/>Aprendiz · Instructor · Coordinador · Programador"])
+    subgraph APP["AsistenciaApp Móvil (React Native + Expo)"]
+        direction TB
+        NAV["Navegación (React Navigation)<br/>RootNavigator · AppTabs por rol"]
+        SCR["Pantallas (screens/)"]
+        CMP["Componentes reutilizables (components/)"]
+        CTX["AuthContext (usuario, rol, signIn, signOut)"]
+        HK["Hooks (hooks/useData.js · useAsyncData.js)"]
+        SRV["Servicios (services/)<br/>authService · asistenciaService · fichaService<br/>sesionService · justificacionService · notificacionService · seguimientoService"]
+        STO["Almacenamiento seguro<br/>SecureStore (móvil) · AsyncStorage (ajustes)"]
+    end
+    subgraph F1["Fase 1 — MVP"]
+        MOCK[("JSON simulado<br/>src/data/mock/*.json")]
+    end
+    subgraph F2["Fase 2 — Integración"]
+        API["API REST Node.js + Express<br/>(backend de AsistenciaApp)"]
+        DB[("PostgreSQL")]
+        LECT["Lectores biométricos<br/>ZKTeco (PUSH/ADMS)"]
+    end
+    U --> NAV --> SCR
+    SCR --> CMP
+    SCR --> HK
+    SCR --> CTX
+    HK --> SRV
+    CTX --> SRV
+    CTX --> STO
+    SRV -->|"modo = mock"| MOCK
+    SRV -->|"modo = api (fetch + JWT)"| API
+    API --> DB
+    LECT -->|"marcaciones"| API

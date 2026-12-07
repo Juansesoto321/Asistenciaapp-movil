@@ -1,0 +1,22 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+flowchart TB
+    subgraph SCR["AsistenciaHistoryScreen (padre)"]
+        ST["estado local: filtro"]
+    end
+    HK["useMiHistorial()<br/>{ data, loading, error, reload }"]
+    SV["asistenciaService.getMiHistorial(usuario)"]
+    AUTH["useAuth() → usuario, rol"]
+    DS["DataState"]
+    FC["FilterChips"]
+    LI["ListItem × N"]
+    SB["StatusBadge"]
+    AUTH -->|"usuario"| HK
+    HK -->|"llama"| SV
+    SV -->|"Promise"| HK
+    HK -->|"loading / error / isEmpty / reload"| DS
+    SCR -->|"props: options, value"| FC
+    FC -.->|"callback onChange(valor)"| ST
+    ST -->|"filtra data.detalle"| LI
+    DS -->|"children"| LI
+    LI -->|"props: estado"| SB
+    DS -.->|"onRetry → reload()"| HK

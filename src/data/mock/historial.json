@@ -1,0 +1,25 @@
+{
+  "10": {
+    "fichas": [{ "id_ficha": 1, "numero_ficha": "3311983", "programa": "Análisis y Desarrollo de Software", "estado_matricula": "activa" }],
+    "id_ficha": 1,
+    "detalle": [
+      { "fecha": "2026-12-07", "estado": "presente", "hora": "06:58", "metodo": "huella", "observacion": null, "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Desarrollo de aplicaciones móviles" },
+      { "fecha": "2026-12-04", "estado": "tardanza", "hora": "07:22", "metodo": "huella", "observacion": "Llegó 22 minutos después del inicio", "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Desarrollo de aplicaciones móviles" },
+      { "fecha": "2026-12-03", "estado": "presente", "hora": "06:55", "metodo": "huella", "observacion": null, "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Bases de datos relacionales" },
+      { "fecha": "2026-12-02", "estado": "ausente", "hora": null, "metodo": null, "observacion": "Sin marcación registrada", "estado_soporte": "pendiente", "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Bases de datos relacionales" },
+      { "fecha": "2026-12-01", "estado": "presente", "hora": "06:57", "metodo": "huella", "observacion": null, "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Pruebas de software" },
+      { "fecha": "2026-11-30", "estado": "presente", "hora": "06:59", "metodo": "huella", "observacion": null, "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Pruebas de software" },
+      { "fecha": "2026-11-27", "estado": "justificada", "hora": null, "metodo": "manual", "observacion": "Cita médica con soporte aprobado", "estado_soporte": "aprobada", "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Desarrollo de aplicaciones móviles" },
+      { "fecha": "2026-11-26", "estado": "presente", "hora": "06:54", "metodo": "huella", "observacion": null, "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Desarrollo de aplicaciones móviles" },
+      { "fecha": "2026-11-25", "estado": "tardanza", "hora": "07:12", "metodo": "huella", "observacion": "Llegó 12 minutos después del inicio", "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Bases de datos relacionales" },
+      { "fecha": "2026-11-24", "estado": "presente", "hora": "06:56", "metodo": "huella", "observacion": null, "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Bases de datos relacionales" },
+      { "fecha": "2026-11-23", "estado": "ausente", "hora": null, "metodo": null, "observacion": "Sin marcación registrada", "estado_soporte": "vencida", "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Pruebas de software" },
+      { "fecha": "2026-11-20", "estado": "presente", "hora": "06:58", "metodo": "huella", "observacion": null, "estado_soporte": null, "hora_inicio": "07:00", "hora_fin": "12:00", "competencia": "Pruebas de software" }
+    ]
+  },
+  "11": {
+    "fichas": [{ "id_ficha": 2, "numero_ficha": "3311990", "programa": "Análisis y Desarrollo de Software", "estado_matricula": "activa" }],
+    "id_ficha": 2,
+    "detalle": []
+  }
+}

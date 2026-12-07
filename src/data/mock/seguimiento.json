@@ -1,0 +1,18 @@
+{
+  "estadisticas": { "fichas_activas": 3, "aprendices_activos": 14, "sesiones_hoy": 2, "promedio_asistencia": 82, "minimo": 80, "huellas_sin_registrar": 1 },
+  "resumen": {
+    "minimo": 80,
+    "por_ficha": [
+      { "id_ficha": 1, "numero_ficha": "3311983", "programa": "Análisis y Desarrollo de Software", "clases": 12, "presentes": 70, "tardanzas": 14, "ausencias": 8, "justificadas": 4, "porcentaje": 86 },
+      { "id_ficha": 2, "numero_ficha": "3311990", "programa": "Análisis y Desarrollo de Software", "clases": 9, "presentes": 36, "tardanzas": 8, "ausencias": 10, "justificadas": 0, "porcentaje": 78 }
+    ],
+    "mas_faltas": [
+      { "id_usuario": 17, "aprendiz": "Juliana Ospina Vega", "documento": "1000000017", "id_ficha": 1, "numero_ficha": "3311983", "clases": 12, "ausencias": 4, "tardanzas": 1, "porcentaje": 58 },
+      { "id_usuario": 21, "aprendiz": "Sergio Molina Paz", "documento": "1000000021", "id_ficha": 2, "numero_ficha": "3311990", "clases": 9, "ausencias": 3, "tardanzas": 2, "porcentaje": 67 }
+    ],
+    "bajo_minimo": [
+      { "id_usuario": 17, "aprendiz": "Juliana Ospina Vega", "documento": "1000000017", "id_ficha": 1, "numero_ficha": "3311983", "clases": 12, "ausencias": 4, "tardanzas": 1, "porcentaje": 58 },
+      { "id_usuario": 21, "aprendiz": "Sergio Molina Paz", "documento": "1000000021", "id_ficha": 2, "numero_ficha": "3311990", "clases": 9, "ausencias": 3, "tardanzas": 2, "porcentaje": 67 }
+    ]
+  }
+}

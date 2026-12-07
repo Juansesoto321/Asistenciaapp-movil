@@ -1,0 +1,20 @@
+{
+  "fichas": [
+    { "id": "3311983", "programa": "Análisis y Desarrollo de Software", "jornada": "Diurna", "trimestre": 6, "instructorLider": "Jesús Ropero Barbosa" },
+    { "id": "3311990", "programa": "Análisis y Desarrollo de Software", "jornada": "Nocturna", "trimestre": 6, "instructorLider": "Instructor Demo" },
+    { "id": "3299001", "programa": "Gestión Empresarial", "jornada": "Diurna", "trimestre": 3, "instructorLider": "Instructora Demo" }
+  ],
+  "registrosAsistencia": [
+    { "id": "REG-001", "fichaId": "3311983", "aprendizNombre": "Laura Gómez Rincón", "fecha": "2026-12-07", "estado": "Presente", "observacion": "Ingreso puntual registrado" },
+    { "id": "REG-002", "fichaId": "3311983", "aprendizNombre": "Andrés Torres Mejía", "fecha": "2026-12-07", "estado": "Presente", "observacion": "Ingreso puntual registrado" },
+    { "id": "REG-003", "fichaId": "3311983", "aprendizNombre": "Camilo Herrera Pinto", "fecha": "2026-12-07", "estado": "Tardanza", "observacion": "Llegó 18 minutos después del inicio" },
+    { "id": "REG-004", "fichaId": "3311983", "aprendizNombre": "Juliana Ospina Vega", "fecha": "2026-12-07", "estado": "Ausente", "observacion": "Sin marcación registrada" },
+    { "id": "REG-005", "fichaId": "3311983", "aprendizNombre": "Mateo Suárez Roa", "fecha": "2026-12-07", "estado": "Justificada", "observacion": "Incapacidad médica con soporte aprobado" },
+    { "id": "REG-006", "fichaId": "3311983", "aprendizNombre": "Laura Gómez Rincón", "fecha": "2026-12-04", "estado": "Tardanza", "observacion": "Llegó 22 minutos después del inicio" },
+    { "id": "REG-007", "fichaId": "3311983", "aprendizNombre": "Sofía Marín Duarte", "fecha": "2026-12-04", "estado": "Presente", "observacion": "Ingreso puntual registrado" },
+    { "id": "REG-008", "fichaId": "3311990", "aprendizNombre": "Carlos Ríos Peña", "fecha": "2026-12-07", "estado": "Presente", "observacion": "Ingreso puntual registrado" },
+    { "id": "REG-009", "fichaId": "3311990", "aprendizNombre": "Paula Acosta Nieto", "fecha": "2026-12-07", "estado": "Ausente", "observacion": "Sin marcación registrada" },
+    { "id": "REG-010", "fichaId": "3311990", "aprendizNombre": "Sergio Molina Paz", "fecha": "2026-12-07", "estado": "Tardanza", "observacion": "Llegó 9 minutos después del inicio" },
+    { "id": "REG-011", "fichaId": "3311990", "aprendizNombre": "Isabela Cruz Beltrán", "fecha": "2026-12-04", "estado": "Presente", "observacion": "Ingreso puntual registrado" }
+  ]
+}

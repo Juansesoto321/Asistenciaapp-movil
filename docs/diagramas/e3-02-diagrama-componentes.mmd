@@ -1,0 +1,26 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'18px'}, 'flowchart':{'nodeSpacing':35,'rankSpacing':40,'curve':'basis'}}}%%
+flowchart TB
+    subgraph NAVC["navigation/"]
+        direction LR
+        RN["RootNavigator"] --> AT["AppTabs"] --> TC["tabsConfig<br/>pestañas por rol"]
+    end
+    subgraph SC["screens/"]
+        direction LR
+        AU["auth<br/>LoginScreen"] ~~~ AP["aprendiz<br/>HomeAprendiz<br/>AsistenciaHistory"] ~~~ IN["instructor<br/>HomeInstructor · Fichas<br/>DetalleFicha · DetalleSesion"] ~~~ CO["coordinador<br/>Seguimiento"] ~~~ SH["shared<br/>Notificaciones<br/>Justificaciones · Perfil"]
+    end
+    subgraph CP["components/"]
+        direction LR
+        UI["Button · Input · Logo<br/>Screen · SectionTitle"] ~~~ DT["DataState<br/>LoadingIndicator · ErrorBanner<br/>EmptyState"] ~~~ LS["ListItem · SummaryCard<br/>StatusBadge · FilterChips"]
+    end
+    subgraph LG["Lógica"]
+        direction LR
+        CX["context/AuthContext"] ~~~ HU["hooks/useData<br/>useAsyncData"]
+    end
+    subgraph DS["Datos"]
+        direction LR
+        SV["services/*<br/>apiClient"] ~~~ ST["storage/<br/>secureStorage"] ~~~ CF["config/<br/>config · settings"]
+    end
+    NAVC --> SC
+    SC --> CP
+    SC --> LG
+    LG --> DS

@@ -1,0 +1,32 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+sequenceDiagram
+    actor U as Usuario
+    participant LS as LoginScreen
+    participant AC as AuthContext
+    participant AS as authService
+    participant AP as apiClient
+    participant BE as Backend (Express)
+    participant HS as AsistenciaHistoryScreen
+    participant HK as useMiHistorial
+    participant SV as asistenciaService
+    U->>LS: correo + contraseña
+    LS->>LS: validateLogin() (cliente)
+    LS->>AC: signIn(correo, contrasena)
+    AC->>AS: login(correo, contrasena)
+    AS->>AP: request('/api/auth/login', POST)
+    AP->>BE: POST /api/auth/login { correo, contrasena }
+    BE-->>AP: 200 { token, usuario }
+    AP-->>AS: datos
+    AS-->>AC: { token, usuario }
+    AC->>AC: guarda sesión (SecureStore) + setAuthToken(token)
+    AC-->>LS: usuario → el navegador muestra las pestañas del rol
+    U->>HS: abre la pestaña Asistencia
+    HS->>HK: useMiHistorial()
+    HK->>SV: getMiHistorial(usuario)
+    SV->>AP: request('/api/reportes/mi-historial')
+    AP->>BE: GET + Authorization: Bearer token
+    BE-->>AP: 200 { fichas, detalle[], resumen }
+    AP-->>SV: datos
+    SV-->>HK: datos
+    HK-->>HS: { data, loading:false, error:null }
+    HS-->>U: lista de registros con StatusBadge

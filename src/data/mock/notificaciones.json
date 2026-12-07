@@ -1,0 +1,18 @@
+{
+  "10": [
+    { "id_notificacion": 1, "tipo": "justificacion", "titulo": "Justificación en revisión", "mensaje": "Tu soporte del 2 de diciembre está pendiente de revisión por el instructor.", "leida": false, "creado_en": "2026-12-05T18:21:00-05:00" },
+    { "id_notificacion": 2, "tipo": "asistencia", "titulo": "Tardanza registrada", "mensaje": "Se registró una tardanza el 4 de diciembre en Desarrollo de aplicaciones móviles.", "leida": false, "creado_en": "2026-12-04T07:23:00-05:00" },
+    { "id_notificacion": 3, "tipo": "justificacion", "titulo": "Justificación aprobada", "mensaje": "Tu inasistencia del 27 de noviembre fue justificada.", "leida": true, "creado_en": "2026-11-28T15:41:00-05:00" },
+    { "id_notificacion": 4, "tipo": "alerta", "titulo": "Plazo de justificación vencido", "mensaje": "El plazo para justificar la ausencia del 23 de noviembre ya venció.", "leida": true, "creado_en": "2026-11-26T07:01:00-05:00" }
+  ],
+  "11": [],
+  "20": [
+    { "id_notificacion": 11, "tipo": "justificacion", "titulo": "Nuevas justificaciones", "mensaje": "Tienes 2 justificaciones pendientes por validar.", "leida": false, "creado_en": "2026-12-06T09:06:00-05:00" },
+    { "id_notificacion": 12, "tipo": "asistencia", "titulo": "Sesión en curso", "mensaje": "La sesión de la ficha 3311983 está activa en el ambiente 201.", "leida": false, "creado_en": "2026-12-07T07:00:00-05:00" },
+    { "id_notificacion": 13, "tipo": "alerta", "titulo": "Aprendiz bajo el mínimo", "mensaje": "Un aprendiz de la ficha 3311990 está por debajo del 80 % de asistencia.", "leida": true, "creado_en": "2026-12-01T08:00:00-05:00" }
+  ],
+  "30": [
+    { "id_notificacion": 21, "tipo": "alerta", "titulo": "Fichas bajo el mínimo", "mensaje": "La ficha 3311990 está por debajo del porcentaje mínimo de asistencia.", "leida": false, "creado_en": "2026-12-06T08:00:00-05:00" }
+  ],
+  "40": []
+}

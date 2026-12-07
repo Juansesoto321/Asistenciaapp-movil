@@ -1,0 +1,21 @@
+{
+  "1": [
+    { "id_matricula": 1, "estado": "activa", "id_usuario": 10, "nombres": "Laura", "apellidos": "Gómez Rincón", "documento": "1000000010" },
+    { "id_matricula": 2, "estado": "activa", "id_usuario": 12, "nombres": "Andrés", "apellidos": "Torres Mejía", "documento": "1000000012" },
+    { "id_matricula": 3, "estado": "activa", "id_usuario": 13, "nombres": "Sofía", "apellidos": "Marín Duarte", "documento": "1000000013" },
+    { "id_matricula": 4, "estado": "activa", "id_usuario": 14, "nombres": "Daniel", "apellidos": "Castro León", "documento": "1000000014" },
+    { "id_matricula": 5, "estado": "activa", "id_usuario": 15, "nombres": "Valentina", "apellidos": "Ruiz Cano", "documento": "1000000015" },
+    { "id_matricula": 6, "estado": "activa", "id_usuario": 16, "nombres": "Camilo", "apellidos": "Herrera Pinto", "documento": "1000000016" },
+    { "id_matricula": 7, "estado": "activa", "id_usuario": 17, "nombres": "Juliana", "apellidos": "Ospina Vega", "documento": "1000000017" },
+    { "id_matricula": 8, "estado": "activa", "id_usuario": 18, "nombres": "Mateo", "apellidos": "Suárez Roa", "documento": "1000000018" }
+  ],
+  "2": [
+    { "id_matricula": 9, "estado": "activa", "id_usuario": 11, "nombres": "Carlos", "apellidos": "Ríos Peña", "documento": "1000000011" },
+    { "id_matricula": 10, "estado": "activa", "id_usuario": 19, "nombres": "Paula", "apellidos": "Acosta Nieto", "documento": "1000000019" },
+    { "id_matricula": 11, "estado": "activa", "id_usuario": 21, "nombres": "Sergio", "apellidos": "Molina Paz", "documento": "1000000021" },
+    { "id_matricula": 12, "estado": "activa", "id_usuario": 22, "nombres": "Isabela", "apellidos": "Cruz Beltrán", "documento": "1000000022" },
+    { "id_matricula": 13, "estado": "activa", "id_usuario": 23, "nombres": "Tomás", "apellidos": "Gil Arango", "documento": "1000000023" },
+    { "id_matricula": 14, "estado": "activa", "id_usuario": 24, "nombres": "Natalia", "apellidos": "Sierra Luna", "documento": "1000000024" }
+  ],
+  "3": []
+}

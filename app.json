@@ -1,11 +1,12 @@
 {
   "expo": {
     "name": "AsistenciaApp",
-    "slug": "movil",
+    "slug": "asistenciaapp-movil",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "plugins": ["expo-secure-store"],
     "ios": {
       "supportsTablet": true
     },
@@ -18,6 +19,8 @@
       }
     },
     "web": {
+      "bundler": "metro",
+      "output": "single",
       "favicon": "./assets/favicon.png"
     }
   }

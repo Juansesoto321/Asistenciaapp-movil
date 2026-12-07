@@ -1,0 +1,20 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+sequenceDiagram
+    actor U as Usuario
+    participant L as ListaScreen
+    participant HK as useRegistros
+    participant SV as asistenciaService
+    participant R as RegistroItem
+    participant D as DetalleScreen
+    U->>L: Abre la app
+    L->>HK: useRegistros(null)
+    HK->>SV: fetchRegistros(null)
+    SV-->>HK: registros[] (tras ~450 ms simulados)
+    HK-->>L: { data, loading:false, error:null }
+    L->>R: props { item }
+    U->>R: Toca un registro
+    R-->>L: onSelect(item)
+    L->>D: navigate('Detalle', { registroId })
+    D->>SV: fetchRegistroById(registroId)
+    SV-->>D: { registro, ficha }
+    D-->>U: Muestra detalle

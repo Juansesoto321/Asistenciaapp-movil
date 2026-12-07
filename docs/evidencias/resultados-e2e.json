@@ -1,0 +1,105 @@
+{
+  "generado": "2026-12-07T04:02:03.535Z",
+  "entorno": "Expo web build (react-native-web) en Chrome, viewport 390x844 @2x, zona horaria America/Bogota",
+  "resultados": [
+    {
+      "caso": "CP-01",
+      "escenario": "Login con credenciales válidas",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-01_login-aprendiz-inicio.png",
+        "CP-01_login-instructor-inicio.png"
+      ],
+      "detalle": "Aprendiz e instructor ingresan y llegan a la pantalla de inicio de su rol."
+    },
+    {
+      "caso": "CP-02",
+      "escenario": "Validación de campos vacíos (sin llamar al servicio)",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-02_campos-vacios.png"
+      ],
+      "detalle": "Mensaje de campo obligatorio y de formato de correo; 0 peticiones al servidor."
+    },
+    {
+      "caso": "CP-03",
+      "escenario": "Credenciales incorrectas",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-03_credenciales-incorrectas.png"
+      ],
+      "detalle": "Alerta de error y permanencia en Login, en modo simulado y en modo API (HTTP 401)."
+    },
+    {
+      "caso": "CP-04",
+      "escenario": "Navegación condicional por rol",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-04_pestanas-aprendiz.png",
+        "CP-04_pestanas-instructor.png",
+        "CP-04_pestanas-coordinador.png"
+      ],
+      "detalle": "Aprendiz: Inicio, Asistencia, Avisos, Perfil | Instructor: Inicio, Fichas, Justif., Avisos, Perfil | Coordinador: Seguimiento, Fichas, Avisos, Perfil."
+    },
+    {
+      "caso": "CP-05",
+      "escenario": "Navegación entre pestañas y stack sin perder estado",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-05_detalle-ficha.png"
+      ],
+      "detalle": "Pestañas y detalle (stack) fluyen sin recargar; el filtro aplicado se conserva al volver."
+    },
+    {
+      "caso": "CP-06",
+      "escenario": "Consulta del historial de asistencia (aprendiz)",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-06_estado-cargando.png",
+        "CP-06_historial-asistencia.png",
+        "CP-06_historial-filtro-tardanza.png"
+      ],
+      "detalle": "Estado de carga visible; 12 registros con StatusBadge; el filtro \"Tardanza\" deja 2."
+    },
+    {
+      "caso": "CP-07",
+      "escenario": "Consulta de fichas y sesiones (instructor)",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-07_inicio-instructor-clases-hoy.png",
+        "CP-07_detalle-sesion.png"
+      ],
+      "detalle": "Detalle de la sesión: 8 aprendices con estado y resumen (5 presentes)."
+    },
+    {
+      "caso": "CP-08",
+      "escenario": "Cierre de sesión",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-08_perfil-antes-de-cerrar.png",
+        "CP-08_login-tras-cerrar-sesion.png"
+      ],
+      "detalle": "Regresa a Login y, al recargar, no se restaura la sesión."
+    },
+    {
+      "caso": "CP-09",
+      "escenario": "Estado sin registros (Empty State)",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-09_estado-vacio-inicio.png",
+        "CP-09_estado-vacio-avisos.png"
+      ],
+      "detalle": "Pantallas informativas sin fallar cuando no hay registros ni notificaciones."
+    },
+    {
+      "caso": "CP-10",
+      "escenario": "Error de red con opción de reintento (servidor apagado)",
+      "estado": "Aprobado",
+      "capturas": [
+        "CP-10_error-de-red.png",
+        "CP-10_reintento-exitoso.png"
+      ],
+      "detalle": "ErrorBanner con \"Reintentar\" ante conexión rechazada; al volver el servidor, Reintentar carga los datos."
+    }
+  ]
+}

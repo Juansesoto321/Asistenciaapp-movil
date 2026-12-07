@@ -1,0 +1,5 @@
+[
+  { "id_ficha": 1, "numero_ficha": "3311983", "programa": "Análisis y Desarrollo de Software", "jornada": "mañana", "periodo": "2026-2", "instructor": "Marta Vargas Soler", "id_instructor": 20, "estado": "activa", "total_aprendices": 8, "total_clases": 12, "porcentaje_asistencia": 86 },
+  { "id_ficha": 2, "numero_ficha": "3311990", "programa": "Análisis y Desarrollo de Software", "jornada": "tarde", "periodo": "2026-2", "instructor": "Marta Vargas Soler", "id_instructor": 20, "estado": "activa", "total_aprendices": 6, "total_clases": 9, "porcentaje_asistencia": 78 },
+  { "id_ficha": 3, "numero_ficha": "3320145", "programa": "Gestión de Redes de Datos", "jornada": "noche", "periodo": "2026-2", "instructor": "Coordinación Demo", "id_instructor": 30, "estado": "activa", "total_aprendices": 0, "total_clases": 0, "porcentaje_asistencia": null }
+]

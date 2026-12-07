@@ -1,0 +1,18 @@
+✔ CP-01 · Login con credenciales válidas (5939.111976ms)
+✔ CP-02 · Validación de campos vacíos (sin llamar al servicio) (473.899988ms)
+✔ CP-03 · Credenciales incorrectas (1829.978939ms)
+✔ CP-04 · Navegación condicional por rol (5981.291184ms)
+✔ CP-05 · Navegación entre pestañas y stack sin perder estado (7357.60508ms)
+✔ CP-06 · Consulta del historial de asistencia (aprendiz) (4599.600946ms)
+✔ CP-07 · Consulta de fichas y sesiones (instructor) (4504.147918ms)
+✔ CP-08 · Cierre de sesión (1860.757502ms)
+✔ CP-09 · Estado sin registros (Empty State) (4522.119878ms)
+✔ CP-10 · Error de red con opción de reintento (servidor apagado) (778.059021ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38251.248935

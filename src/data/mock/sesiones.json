@@ -1,0 +1,22 @@
+{
+  "hoy": [
+    { "id_horario": 101, "hora_inicio": "07:00", "hora_fin": "12:00", "excluir_festivos": true, "numero_ficha": "3311983", "programa": "Análisis y Desarrollo de Software", "numero_ambiente": "201", "instructor": "Marta Vargas Soler", "id_instructor": 20, "estado_lector": "en_linea", "id_sesion": 501, "estado_sesion": "activa", "matriculados": 8, "presentes": 5, "tardanzas": 1, "ausentes": 1, "justificadas": 1 },
+    { "id_horario": 102, "hora_inicio": "13:00", "hora_fin": "18:00", "excluir_festivos": true, "numero_ficha": "3311990", "programa": "Análisis y Desarrollo de Software", "numero_ambiente": "305", "instructor": "Marta Vargas Soler", "id_instructor": 20, "estado_lector": "en_linea", "id_sesion": null, "estado_sesion": null, "matriculados": 6, "presentes": 0, "tardanzas": 0, "ausentes": 0, "justificadas": 0 }
+  ],
+  "detalle": {
+    "501": {
+      "id_sesion": 501, "fecha": "2026-12-07", "estado": "activa", "hora_apertura": "2026-12-07T07:00:00-05:00", "hora_cierre": null,
+      "hora_inicio": "07:00", "hora_fin": "12:00", "id_instructor": 20, "numero_ficha": "3311983", "programa": "Análisis y Desarrollo de Software", "numero_ambiente": "201",
+      "aprendices": [
+        { "id_usuario": 14, "nombres": "Daniel", "apellidos": "Castro León", "documento": "1000000014", "estado": "presente", "hora_marca": "06:57", "metodo": "huella", "observacion": null },
+        { "id_usuario": 10, "nombres": "Laura", "apellidos": "Gómez Rincón", "documento": "1000000010", "estado": "presente", "hora_marca": "06:58", "metodo": "huella", "observacion": null },
+        { "id_usuario": 16, "nombres": "Camilo", "apellidos": "Herrera Pinto", "documento": "1000000016", "estado": "tardanza", "hora_marca": "07:18", "metodo": "huella", "observacion": "Llegó 18 minutos después del inicio" },
+        { "id_usuario": 13, "nombres": "Sofía", "apellidos": "Marín Duarte", "documento": "1000000013", "estado": "presente", "hora_marca": "06:55", "metodo": "huella", "observacion": null },
+        { "id_usuario": 17, "nombres": "Juliana", "apellidos": "Ospina Vega", "documento": "1000000017", "estado": "ausente", "hora_marca": null, "metodo": null, "observacion": null },
+        { "id_usuario": 15, "nombres": "Valentina", "apellidos": "Ruiz Cano", "documento": "1000000015", "estado": "presente", "hora_marca": "06:59", "metodo": "huella", "observacion": null },
+        { "id_usuario": 18, "nombres": "Mateo", "apellidos": "Suárez Roa", "documento": "1000000018", "estado": "justificada", "hora_marca": null, "metodo": "manual", "observacion": "Incapacidad médica registrada por el instructor" },
+        { "id_usuario": 12, "nombres": "Andrés", "apellidos": "Torres Mejía", "documento": "1000000012", "estado": "presente", "hora_marca": "06:54", "metodo": "huella", "observacion": null }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+flowchart TB
+    subgraph PRES["Capa de presentación"]
+        SCR["Pantallas (screens/)<br/>ListaScreen · DetalleScreen"]
+        CMP["Componentes (components/)<br/>RegistroItem · StatusBadge · LoadingIndicator · EmptyState · ErrorBanner"]
+    end
+    subgraph LOG["Capa de lógica y estado"]
+        HK["Hooks (hooks/)<br/>useAsyncData · useFichas · useRegistros · useRegistro"]
+    end
+    subgraph DAT["Capa de datos"]
+        SRV["Servicios (services/)<br/>asistenciaService.js"]
+        JSON[("data/mockData.json<br/>fichas + registrosAsistencia")]
+        API["API REST real<br/>(reemplazo futuro)"]
+    end
+    SCR -->|"usa"| HK
+    SCR -->|"renderiza + props"| CMP
+    CMP -.->|"callbacks (onSelect)"| SCR
+    HK -->|"llama funciones async"| SRV
+    SRV -->|"Fase actual: lee"| JSON
+    SRV -.->|"Fase futura: fetch()"| API

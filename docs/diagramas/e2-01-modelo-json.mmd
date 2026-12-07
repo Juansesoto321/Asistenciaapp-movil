@@ -1,0 +1,18 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'16px','actorBkg':'#0c0d0d','actorTextColor':'#ffffff','actorBorder':'#0c0d0d','signalColor':'#2b3430','noteBkgColor':'#fff3d1','noteTextColor':'#0c0d0d'}}}%%
+erDiagram
+    FICHAS ||--o{ REGISTROS_ASISTENCIA : "tiene (fichaId)"
+    FICHAS {
+        string id PK
+        string programa
+        string jornada
+        number trimestre
+        string instructorLider
+    }
+    REGISTROS_ASISTENCIA {
+        string id PK
+        string fichaId FK
+        string aprendizNombre
+        string fecha "ISO yyyy-mm-dd"
+        string estado "Presente, Tardanza, Ausente, Justificada"
+        string observacion
+    }

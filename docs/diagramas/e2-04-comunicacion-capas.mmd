@@ -1,0 +1,27 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'18px'}, 'flowchart':{'nodeSpacing':35,'rankSpacing':40,'curve':'basis'}}}%%
+flowchart TB
+    subgraph S["1 · Servicios (services/)"]
+        direction LR
+        F1["fetchFichas()"] ~~~ F2["fetchRegistros(fichaId)"] ~~~ F3["fetchRegistroById(id)"]
+    end
+    subgraph H["2 · Hooks (hooks/)"]
+        direction LR
+        H1["useFichas()"] ~~~ H2["useRegistros(fichaId)"] ~~~ H3["useRegistro(id)"]
+    end
+    subgraph P["3 · Pantallas (screens/)"]
+        direction LR
+        P1["ListaScreen<br/>estado: fichaId, búsqueda"] ~~~ P2["DetalleScreen"]
+    end
+    subgraph C["4 · Componentes (components/)"]
+        direction LR
+        C1["RegistroItem"] ~~~ C2["StatusBadge"]
+    end
+    F1 -->|"Promise"| H1
+    F2 -->|"Promise"| H2
+    F3 -->|"Promise"| H3
+    H2 -->|"{ data, loading, error, reload }"| P1
+    H3 -->|"{ data, loading, error, reload }"| P2
+    P1 -->|"props: item"| C1
+    C1 -.->|"callback onSelect(item)"| P1
+    C1 -->|"props: estado"| C2
+    P1 -->|"navigate('Detalle', { registroId })"| P2

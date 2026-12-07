@@ -1,0 +1,10 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e6f9ee','primaryBorderColor':'#117a3c','primaryTextColor':'#0c0d0d','lineColor':'#2b3430','secondaryColor':'#f4f6f5','tertiaryColor':'#ffffff','fontFamily':'Arial, Helvetica, sans-serif','fontSize':'18px'}, 'flowchart':{'nodeSpacing':30,'rankSpacing':30,'curve':'basis'}}}%%
+flowchart TB
+    A(["Usuario abre la lista<br/>ListaScreen → useRegistros(fichaId)"]) --> C["LoadingIndicator mientras<br/>fetchRegistros(fichaId) responde"]
+    C --> E{"¿Respuesta?"}
+    E -->|"Falla"| F["ErrorBanner + botón Reintentar<br/>(reload() vuelve a cargar)"]
+    E -->|"Éxito"| I{"¿Lista vacía?"}
+    I -->|"Sí"| J["EmptyState<br/>«Esta ficha no tiene registros»"]
+    I -->|"No"| K["FlatList de RegistroItem"]
+    K --> M["Usuario toca un registro →<br/>navigate('Detalle', { registroId })"]
+    M --> P(["DetalleScreen: useRegistro(id)<br/>muestra registro + ficha relacionada"])

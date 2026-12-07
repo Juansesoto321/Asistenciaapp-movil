@@ -1,0 +1,7 @@
+[
+  { "id": 10, "nombres": "Laura", "apellidos": "Gómez Rincón", "correo": "laura.gomez@demo.sena.edu.co", "rol": "aprendiz", "documento": "1000000010", "telefono": "3001112233" },
+  { "id": 11, "nombres": "Carlos", "apellidos": "Ríos Peña", "correo": "carlos.rios@demo.sena.edu.co", "rol": "aprendiz", "documento": "1000000011", "telefono": "3004445566" },
+  { "id": 20, "nombres": "Marta", "apellidos": "Vargas Soler", "correo": "marta.vargas@demo.sena.edu.co", "rol": "instructor", "documento": "1000000020", "telefono": "3007778899" },
+  { "id": 30, "nombres": "Coordinación", "apellidos": "Demo", "correo": "coordinador@demo.sena.edu.co", "rol": "coordinador", "documento": "1000000030", "telefono": null },
+  { "id": 40, "nombres": "Programador", "apellidos": "Académico Demo", "correo": "programador@demo.sena.edu.co", "rol": "programador", "documento": "1000000040", "telefono": null }
+]

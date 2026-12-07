@@ -1,0 +1,67 @@
+{
+  "generado": "2026-12-07T04:02:36.651Z",
+  "entorno": "Expo web build (react-native-web) en Chrome, viewport 390x844 @2x",
+  "resultados": [
+    {
+      "caso": "E2-01",
+      "escenario": "Carga inicial: estado de carga y luego listado de registros",
+      "estado": "Aprobado",
+      "capturas": [
+        "E2-01_estado-cargando.png",
+        "E2-01_listado-registros.png"
+      ],
+      "detalle": "Primero aparece el indicador de carga; después los 11 registros del JSON."
+    },
+    {
+      "caso": "E2-02",
+      "escenario": "Selección de ficha: filtra la lista y muestra estado vacío si no hay registros",
+      "estado": "Aprobado",
+      "capturas": [
+        "E2-02_filtro-ficha-3311990.png",
+        "E2-02_estado-vacio.png"
+      ],
+      "detalle": "Ficha 3311990 → 4 registros; ficha 3299001 → estado vacío informativo."
+    },
+    {
+      "caso": "E2-03",
+      "escenario": "Selección de un registro y pantalla de detalle",
+      "estado": "Aprobado",
+      "capturas": [
+        "E2-03_detalle-registro.png"
+      ],
+      "detalle": "El detalle muestra el registro y los datos de su ficha relacionada (relación 1:N por fichaId)."
+    },
+    {
+      "caso": "E2-04",
+      "escenario": "Búsqueda por nombre y estado \"sin resultados\"",
+      "estado": "Aprobado",
+      "capturas": [
+        "E2-04_busqueda-sin-resultados.png"
+      ],
+      "detalle": "“laura” → 2 registros; “zzzz” → estado \"Sin resultados\"."
+    },
+    {
+      "caso": "E2-05",
+      "escenario": "Estado de error y reintento",
+      "estado": "Aprobado",
+      "capturas": [
+        "E2-05_estado-error.png"
+      ],
+      "detalle": "Con la falla simulada aparece el ErrorBanner; al desactivarla, Reintentar vuelve a cargar los 11 registros."
+    },
+    {
+      "caso": "E2-06",
+      "escenario": "Actualización de interfaz al cambiar de ficha (estado y props)",
+      "estado": "Aprobado",
+      "capturas": [],
+      "detalle": "Al cambiar el estado `fichaId` el hook recarga y el subtítulo y la lista se actualizan (7 registros)."
+    },
+    {
+      "caso": "E2-07",
+      "escenario": "Volver desde el detalle conserva la ficha seleccionada",
+      "estado": "Aprobado",
+      "capturas": [],
+      "detalle": "La pantalla de lista conserva su estado al regresar del detalle."
+    }
+  ]
+}
